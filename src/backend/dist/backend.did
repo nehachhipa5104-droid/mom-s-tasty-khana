@@ -1,0 +1,54 @@
+type Timestamp = int;
+type OrderInput = 
+ record {
+   customerName: text;
+   customerPhone: text;
+   deliveryAddress: text;
+   eventType: text;
+   locationInfo: text;
+   menuSelection: text;
+   orderDateTime: text;
+   peopleCount: nat;
+ };
+type OrderId = nat;
+type Order = 
+ record {
+   createdAt: Timestamp;
+   customerName: text;
+   customerPhone: text;
+   deliveryAddress: text;
+   eventType: text;
+   id: OrderId;
+   locationInfo: text;
+   menuSelection: text;
+   orderDateTime: text;
+   peopleCount: nat;
+ };
+type MenuItemInput = 
+ record {
+   description: text;
+   imageUrl: text;
+   isAvailable: bool;
+   name: text;
+   price: text;
+ };
+type MenuItemId = nat;
+type MenuItem = 
+ record {
+   description: text;
+   id: MenuItemId;
+   imageUrl: text;
+   isAvailable: bool;
+   name: text;
+   price: text;
+ };
+service : {
+  addMenuItem: (input: MenuItemInput) -> (MenuItem);
+  deleteMenuItem: (id: MenuItemId) -> (bool);
+  getMenuItems: () -> (vec MenuItem) query;
+  getOrders: () -> (vec Order);
+  isAdmin: () -> (bool) query;
+  setAdmin: () -> (bool);
+  submitOrder: (input: OrderInput) -> (Order);
+  updateMenuItem: (id: MenuItemId, input: MenuItemInput) -> (bool);
+}

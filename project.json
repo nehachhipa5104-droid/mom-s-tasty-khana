@@ -1,0 +1,23 @@
+{
+  "overview": "Mom's Tasty Khana is a food ordering website for a Jaipur-based bulk catering service. Customers can browse the menu, view event services (bulk orders, picnic catering, needy distribution, Jaipur delivery), and submit bulk order requests. An admin panel lets the owner manage menu items and view submitted orders.",
+  "features": [
+    "Orange-themed landing page with hero section and smooth navigation",
+    "Dynamic menu grid with 6 dishes including Dal Makhani, Paneer Tikka Masala, Butter Chicken, and more",
+    "Bulk order form with geolocation, event type selection, and date/time picker",
+    "Events & services showcase for catering types",
+    "Contact section with phone numbers and email",
+    "Protected admin panel to manage menu items (add/edit/delete) and view orders",
+    "Fully responsive mobile design"
+  ],
+  "category": "food-ordering",
+  "tags": [
+    "food",
+    "catering",
+    "bulk-orders",
+    "jaipur",
+    "restaurant",
+    "admin-panel",
+    "ordering"
+  ],
+  "last_updated": "2026-04-17T12:21:26.306Z"
+}

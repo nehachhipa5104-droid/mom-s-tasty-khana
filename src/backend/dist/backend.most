@@ -1,0 +1,45 @@
+// Version: 1.0.0
+type MenuItemId__18119667 = Nat;
+type MenuItem__25360883 =
+  {
+    description : Text;
+    id : MenuItemId__18119667;
+    imageUrl : Text;
+    isAvailable : Bool;
+    name : Text;
+    price : Text
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type OrderId__197865225 = Nat;
+type Order__720360493 =
+  {
+    createdAt : Timestamp__301639476;
+    customerName : Text;
+    customerPhone : Text;
+    deliveryAddress : Text;
+    eventType : Text;
+    id : OrderId__197865225;
+    locationInfo : Text;
+    menuSelection : Text;
+    orderDateTime : Text;
+    peopleCount : Nat
+  };
+type Timestamp__301639476 = Int;
+actor {
+  stable adminPrincipal : {var value : ?Principal};
+  stable menuIdCounter : {var value : Nat};
+  stable menuItems :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?MenuItem__25360883]];
+      var elementIndex : Nat__490723111
+    };
+  stable orderIdCounter : {var value : Nat};
+  stable orders :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Order__720360493]];
+      var elementIndex : Nat__490723111
+    }
+};
